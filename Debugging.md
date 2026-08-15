@@ -1,13 +1,12 @@
 # Debugging
 
-No dedicated, NebulaOS-specific kernel debugging guide exists in this repo today — this page is a
-pointer, not a procedure, so it doesn't invent one.
+There's no dedicated kernel debugging guide for this project yet — this page is a pointer, not a
+made-up procedure.
 
-For real-device diagnosis once a kernel is booted, see `NebulaOS-firmware`'s
+For diagnosing a real device once a kernel is booted, see `NebulaOS-firmware`'s
 [Developer Recovery](https://github.com/coreflake1/NebulaOS-firmware/wiki/Developer-Recovery) page
-(SSH access, slot switching if a change leaves a device unbootable) and
-[A/B Slot Model](https://github.com/coreflake1/NebulaOS-firmware/wiki/A-B-Slot-Model) (the automatic
-fallback behavior if a bad kernel is flashed — and its known limitation if the kernel never boots
-far enough for that fallback to arm).
+(SSH access, switching slots if a change leaves a device unbootable) and
+[A/B Slot Model](https://github.com/coreflake1/NebulaOS-firmware/wiki/A-B-Slot-Model) (what happens
+automatically if a bad kernel gets flashed, and the one case where that doesn't help).
 
-If you develop a genuinely reusable kernel-debugging procedure, this is the page to add it to.
+If you figure out a genuinely reusable kernel-debugging trick, this is the page to add it to.

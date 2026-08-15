@@ -1,13 +1,11 @@
 # Branch model
 
-| Branch | Role |
+| Branch | What's there |
 |---|---|
-| `openke` | **Canonical NebulaOS lineage.** Every kernel-source change NebulaOS made — NS2009 touch, the display panel driver, BT H5 vendor extension, a watchdog fix, DTS wiring, `arch/mips/Kconfig` compression selects — lives here as a real, reviewable commit. |
-| `main` | Tracks the original upstream SDK ([`Llixuma/ingenic-linux-kernel6.6-x2000-v1.0-20250221`](https://github.com/Llixuma/ingenic-linux-kernel6.6-x2000-v1.0-20250221)) unmodified — this fork's base, not touched by NebulaOS work. |
+| `openke` | The real NebulaOS lineage. Every kernel change NebulaOS made — NS2009 touch, the display panel driver, the BT H5 vendor extension, a watchdog fix, DTS wiring, some Kconfig compression selects — lives here as an actual commit. |
+| `main` | The unmodified upstream SDK ([`Llixuma/ingenic-linux-kernel6.6-x2000-v1.0-20250221`](https://github.com/Llixuma/ingenic-linux-kernel6.6-x2000-v1.0-20250221)) — this fork's starting point, untouched by any NebulaOS work. |
 
-**The `openke` branch name is historical.** `NebulaOS-kernel` is a NebulaOS component and is
-separate from the [OpenKE](https://github.com/coreflake1/guppyscreen) project — a genuinely
-different, independently-released project that shares an author and some engineering lineage with
-NebulaOS but is not part of it. The branch predates this repo's rename and kept its original name
-rather than being renamed cosmetically for branding. Don't infer any current OpenKE relationship
-from the branch name.
+This looks a little odd because the branch is called `openke`. That's historical — this repo is
+part of NebulaOS, not the separate [OpenKE](https://github.com/coreflake1/guppyscreen) project. The
+branch predates this repo's rename and just never got renamed for branding. Don't read anything
+into the name beyond that.
