@@ -1,8 +1,14 @@
+### 🐧 NebulaOS-kernel
+
 **[Home](Home)**
 
-- [Branch Model](Branch-Model)
-- [Kernel Development](Kernel-Development)
-- [Kernel Build & Test](Kernel-Build-and-Test)
-- [Qualified Variants](Qualified-Variants)
-- [Integration with NebulaOS-firmware](Integration-with-NebulaOS-firmware)
-- [Debugging](Debugging)
+- [What NebulaOS changes](What-NebulaOS-Changes)
+- [Freeze diagnosis](Freeze-Diagnosis)
+- [Scheduling model](Scheduling-Model)
+- [Branch model](Branch-Model)
+- [Build and integration](Build-And-Integration)
+- [The hardware](Hardware)
+
+---
+- [Firmware](https://github.com/NebulaOS-KE/NebulaOS-firmware/wiki)
+- [End-user manual](https://github.com/NebulaOS-KE/NebulaOS/wiki)
